@@ -2,7 +2,9 @@ name: validate
 
 on:
   pull_request:
+    paths-ignore: ['*.md', 'docs/**.md']
   push:
+    paths-ignore: ['*.md', 'docs/**.md']
     branches: [main]
 
 permissions:
