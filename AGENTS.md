@@ -44,3 +44,13 @@ scripts/          build, validate, install
 
 - `core.autocrlf` on Windows would ship `install.sh` with CRLF and break it on Linux. `.gitattributes` pins LF; do not remove it.
 - The generated-file stamp goes *after* frontmatter - a comment before `---` would break skill parsing.
+
+## Changelog and releases
+
+`CHANGELOG.md` follows Keep a Changelog. A change users get has its line under `## [Unreleased]`,
+added in one Markdown-only changelog PR after the code PRs merge (one per batch; CI-, test- and
+internal-docs-only changes skip it). A release, only when a maintainer asks, is a prep PR that moves
+those lines under `## [X.Y.Z] - YYYY-MM-DD`, leaves Unreleased empty, updates the compare links and
+every place naming the version, and says "Part of #N", never a closing keyword; after it merges with
+CI green, a maintainer tags `vX.Y.Z` on that merge commit and the GitHub release notes are that
+section.

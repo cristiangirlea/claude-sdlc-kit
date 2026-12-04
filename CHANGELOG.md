@@ -4,6 +4,13 @@ All notable changes to this kit are recorded here, in [Keep a Changelog](https:/
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-09-15
+
+- Tracker input validation: priorities, report windows and protected metadata are checked; multiline text and literal legacy values are preserved.
+- `--upgrade` / `-Upgrade` with per-file versions and text hashes: untouched files update, local conflicts survive and return exit code 2, `--dry-run` previews; files deleted on purpose stay deleted.
+- A runnable label-normalizer example with recorded agent-session evidence and deterministic replays for both adapters (no model calls).
+- Required aggregate CI checks.
+
 ## [0.2.1] - 2026-09-14
 
 - Fixed invalid agent YAML; source and generated frontmatter now use a strictly validated YAML-compatible subset with JSON-quoted values.
@@ -68,3 +75,7 @@ First working version.
 
 - The Jira backend has not been run against a live instance. Transition ids, custom field ids and required fields are instance-specific and must be discovered per the phased plan.
 - Hooks require Node.js 18+. Without it, the workflow still works; the guardrails do not.
+
+[Unreleased]: https://github.com/cristiangirlea/claude-sdlc-kit/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/cristiangirlea/claude-sdlc-kit/compare/v0.2.1...v0.3.0
+[0.2.1]: https://github.com/cristiangirlea/claude-sdlc-kit/releases/tag/v0.2.1
